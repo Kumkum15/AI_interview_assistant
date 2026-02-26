@@ -1,0 +1,37 @@
+body {
+    background-color: #0b1d3a;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    margin-top: 40px;
+}
+
+video {
+    width: 300px;
+    height: 220px;
+    border-radius: 10px;
+    border: 3px solid #1f4e8c;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background-color: #1f4e8c;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2a6bcf;
+}
+
+#status {
+    margin: 15px;
+    font-size: 18px;
+}

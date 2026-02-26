@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+.venv/
+venv/
+
+# Audio files (IMPORTANT)
+*.mp3
+*.wav
+*.ogg
+audio/
+generated_audio/
+
+# Video / Media
+*.mp4
+*.webm
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node (if ever added)
+node_modules/
+
+# Build
+dist/
+build/
